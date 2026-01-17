@@ -1,0 +1,34 @@
+# --- Universal ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
+
+# --- Security (IMPORTANT) ---
+# Ignores all .env files in any folder
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+
+# --- Frontend (Vite/React) ---
+dist/
+dist-ssr/
+*.local
+coverage/
+
+# --- Backend (Cloudflare/Wrangler) ---
+.wrangler/
+.nyc_output/
+build/Release
+.docusaurus/
+.serverless/
+.temp/
+.cache/
